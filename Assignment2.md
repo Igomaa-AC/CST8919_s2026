@@ -2,7 +2,7 @@
 
 ## Assignment 2 – Cloud Service Alternatives Report
 
-**Due:** Week 15 (August 15, 2026) – Submit GitHub repository link via Brightspace by 11:59 PM  
+**Due:** (August 15, 2026) – Submit GitHub repository link via Brightspace by 11:59 PM  
 **Weight:** 10% of Final Grade  
 **Type:** Individual Assignment  
 
